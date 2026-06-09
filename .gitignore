@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 *.conda
 bts_faf5.csv
+FAF5.7.1/
